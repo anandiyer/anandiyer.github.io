@@ -20,6 +20,19 @@
   ],
   "projects": [
     {
+      "name": "Quantum for AI, AI for quantum",
+      "thesis": "Silicon & Quantum",
+      "thesis_slug": "silicon-quantum",
+      "problem": "A quantum computer has to be tuned by experts before it works and retuned as it drifts. That takes days per chip and a kind of physicist who is very hard to hire, and quantum computers are now headed into data centers that employ none.",
+      "solution": "An AI agent that brings up new quantum chips and keeps them calibrated, sold first to hardware teams racing DOE and DARPA milestones. Every run it logs becomes data, and the same layer later supplies what quantum computers measure to AI models in chemistry and materials.",
+      "timing": "DOE's Genesis Mission is paying teams to use AI to calibrate and control quantum computers. Phase II applications from this year's Phase I teams are due December 17, 2026.",
+      "one_liner": "Quantum computers are moving out of vendor labs and into AI data centers, and nobody there knows how to keep them tuned. We'd back a team that builds the AI agent that brings up and calibrates quantum computers, and we think the company that runs the machines ends up owning the data quantum computers give back to AI.",
+      "wedge": "Calibration and bring-up agent for one qubit type, sold to hardware teams",
+      "trigger": "Phase II applications from FY26 Phase I awardees under DOE's Genesis Mission RFA (DE-FOA-0003612) are due. The RFA's Challenge 8 covers AI for real-time calibration of quantum systems.",
+      "trigger_date": "2026-12-17",
+      "updated": "2026-11-14"
+    },
+    {
       "name": "Error correction and control software for quantum computers",
       "thesis": "Silicon & Quantum",
       "thesis_slug": "silicon-quantum",

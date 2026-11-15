@@ -113,7 +113,7 @@ it timely now.
 
 <!-- rfs:start — generated from _data/projects.json by scripts/render-rfs.mjs; edit Notion, not this -->
 
-23 open problems, last updated Nov 5, 2026: Physical AI & Robotics (2), Silicon & Quantum (5), Open Infrastructure (2), Frontier Systems (14).
+24 open problems, last updated Nov 14, 2026: Physical AI & Robotics (2), Silicon & Quantum (6), Open Infrastructure (2), Frontier Systems (14).
 
 ### Physical AI & Robotics
 
@@ -132,6 +132,13 @@ it timely now.
 - **Updated:** Oct 28, 2026
 
 ### Silicon & Quantum
+
+#### Quantum for AI, AI for quantum
+
+- **Problem:** A quantum computer has to be tuned by experts before it works and retuned as it drifts. That takes days per chip and a kind of physicist who is very hard to hire, and quantum computers are now headed into data centers that employ none.
+- **Solution:** An AI agent that brings up new quantum chips and keeps them calibrated, sold first to hardware teams racing DOE and DARPA milestones. Every run it logs becomes data, and the same layer later supplies what quantum computers measure to AI models in chemistry and materials.
+- **Timing:** DOE's Genesis Mission is paying teams to use AI to calibrate and control quantum computers. Phase II applications from this year's Phase I teams are due December 17, 2026.
+- **Updated:** Nov 14, 2026
 
 #### Error correction and control software for quantum computers
 
